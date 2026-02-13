@@ -1,0 +1,86 @@
+{
+  "products": [
+    {
+      "id": "big-mac",
+      "name": "Big Mac",
+      "price": 4.9,
+      "category": "Burger"
+    },
+    {
+      "id": "fries-medium",
+      "name": "Fries (Medium)",
+      "price": 2.3,
+      "category": "Sides"
+    },
+    {
+      "id": "cola-medium",
+      "name": "Coke (Medium)",
+      "price": 2.2,
+      "category": "Drinks"
+    },
+    {
+      "id": "mc-chicken",
+      "name": "McChicken",
+      "price": 4.1,
+      "category": "Chicken"
+    },
+    {
+      "id": "cheeseburger",
+      "name": "Cheeseburger",
+      "price": 2.5,
+      "category": "Burger"
+    },
+    {
+      "id": "nuggets-6",
+      "name": "Chicken Nuggets (6pc)",
+      "price": 4.0,
+      "category": "Chicken"
+    },
+    {
+      "id": "mcflurry",
+      "name": "McFlurry",
+      "price": 3.4,
+      "category": "Dessert"
+    },
+    {
+      "id": "sundae",
+      "name": "Sundae",
+      "price": 2.9,
+      "category": "Dessert"
+    }
+  ],
+  "deals": [
+    {
+      "id": "big-mac-menu",
+      "name": "Big Mac Menu (Medium)",
+      "items": [
+        { "productId": "big-mac", "quantity": 1 },
+        { "productId": "fries-medium", "quantity": 1 },
+        { "productId": "cola-medium", "quantity": 1 }
+      ],
+      "price": 8.5,
+      "description": "Big Mac + medium fries + medium drink"
+    },
+    {
+      "id": "mc-chicken-menu",
+      "name": "McChicken Menu (Medium)",
+      "items": [
+        { "productId": "mc-chicken", "quantity": 1 },
+        { "productId": "fries-medium", "quantity": 1 },
+        { "productId": "cola-medium", "quantity": 1 }
+      ],
+      "price": 8.1,
+      "description": "McChicken + medium fries + medium drink"
+    },
+    {
+      "id": "cheeseburger-duo",
+      "name": "Cheeseburger Duo",
+      "items": [
+        { "productId": "cheeseburger", "quantity": 2 }
+      ],
+      "price": 4.3,
+      "description": "2x cheeseburger at a better price"
+    }
+  ]
+}
+
